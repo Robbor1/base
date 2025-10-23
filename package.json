@@ -1,0 +1,20 @@
+{
+  "name": "actividades-node",
+  "version": "0.0.1",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx nodemon src/app.js",
+    "dev-env": "npx nodemon --env-file=.env src/app.js"
+  },
+  "author": "roberto",
+  "license": "MIT",
+  "description": "",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "axios": "^1.12.2"
+  }
+}
